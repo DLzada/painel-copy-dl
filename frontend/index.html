@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CopyGenius - Assistente de Marketing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1> CopyGenius</h1>
+    <p>Gere textos de marketing em segundos com IA</p>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <label for="productName">Nome do Produto:</label>
+      <input type="text" id="productName" placeholder="Ex: Café Super Grão">
+
+      <label for="productDesc">Descrição do Produto:</label>
+      <textarea id="productDesc" rows="3" placeholder="Ex: Um café gourmet, 100% arábica, com notas de chocolate..."></textarea>
+
+      <button id="generateButton">Gerar Conteúdo</button>
+    </div>
+
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p>Gerando...</p>
+    </div>
+
+    <div id="results" class="hidden">
+      <h2>Resultados Gerados:</h2>
+      <div id="result-content">
+        </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

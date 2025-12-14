@@ -94,17 +94,17 @@ Aqui estão algumas capturas de tela do CopyGenius em funcionamento.
 #### 1. Formulário de Entrada
 A tela inicial onde o usuário insere o nome e a descrição do produto.
 
-![Formulário de Entrada](image_1.png)
+![Formulário de Entrada](./assets/image_1.png)
 
 #### 2. Resultados Gerados
 Os textos de marketing criados pela IA para Instagram, Twitter e E-mail.
 
-![Resultados Gerados](image_2.png)
+![Resultados Gerados](./assets/image_2.png)
 
 #### 3. Visão Geral da Aplicação
 A página completa, mostrando o fluxo desde a entrada de dados até a exibição dos resultados.
 
-![Visão Geral da Aplicação](image_3.png)
+![Visão Geral da Aplicação](./assets/image_3.png)
 
 
 ## 👨‍💻 Autor
